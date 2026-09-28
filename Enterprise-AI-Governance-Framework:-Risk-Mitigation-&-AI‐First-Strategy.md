@@ -71,3 +71,9 @@ Inside the folders of this repository, you will find resources ready to be deplo
 
 ## 📄 License
 This project is licensed under the MIT License - feel free to adapt, modify, and distribute this framework for your private consulting, enterprise training, and technological adoption pitches.
+
+<img width="1329" height="886" alt="image" src="https://github.com/user-attachments/assets/a681d926-4aca-43ed-a5f3-7624bd3564c4" />
+
+
+<img width="1343" height="895" alt="image" src="https://github.com/user-attachments/assets/00467ae6-e323-4953-abb0-04c453571e3e" />
+
