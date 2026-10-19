@@ -1,5 +1,3 @@
-# Gemini Rapid Modifiers Cheat Sheet
-
 A comprehensive guide to utilizing rapid modifiers, keyword prompts, and slash commands (`/`) to bypass AI robotic formatting, change output styling instantly, and accelerate your engineering workflow.
 
 ## Quick Reference Table
